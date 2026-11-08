@@ -1,0 +1,571 @@
+{
+  "game": "fishing-season",
+  "version": "2.2",
+  "student_id": "avvaiyar",
+  "bay_seed": 682661853,
+  "started_at": "2026-10-16T10:11:37.236Z",
+  "finished_at": "2026-10-16T10:21:17.717Z",
+  "sd": 2.5,
+  "spots": [
+    "Old Pier",
+    "Rocky Point",
+    "Seagrass Bed",
+    "Deep Channel",
+    "Lighthouse Reef"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "key": "standard",
+      "days": 30,
+      "shift_day": null,
+      "total_kg": 217,
+      "strategy_note": "i eliminated shores like near old pier, lighthouse reef & rocky point, focused on central region such as seagrass and deep channel, every now and then tried other regions as well. mostly switching between seagrass and deep channel, when one place hits low",
+      "note_written_at": "2026-10-16T10:16:57.898Z",
+      "choices": [
+        {
+          "day": 1,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 4.5,
+          "decision_ms": 12000
+        },
+        {
+          "day": 2,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 5.1,
+          "decision_ms": 22000
+        },
+        {
+          "day": 3,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 10.6,
+          "decision_ms": 15200
+        },
+        {
+          "day": 4,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 9.5,
+          "decision_ms": 5100
+        },
+        {
+          "day": 5,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 6.9,
+          "decision_ms": 3200
+        },
+        {
+          "day": 6,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 9.5,
+          "decision_ms": 5000
+        },
+        {
+          "day": 7,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 13.1,
+          "decision_ms": 6500
+        },
+        {
+          "day": 8,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 9.7,
+          "decision_ms": 6400
+        },
+        {
+          "day": 9,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 3.2,
+          "decision_ms": 3400
+        },
+        {
+          "day": 10,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 6.7,
+          "decision_ms": 1700
+        },
+        {
+          "day": 11,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 8.5,
+          "decision_ms": 1200
+        },
+        {
+          "day": 12,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 9.6,
+          "decision_ms": 1600
+        },
+        {
+          "day": 13,
+          "spot": 1,
+          "spot_name": "Rocky Point",
+          "catch_kg": 5.1,
+          "decision_ms": 3700
+        },
+        {
+          "day": 14,
+          "spot": 4,
+          "spot_name": "Lighthouse Reef",
+          "catch_kg": 9.5,
+          "decision_ms": 3000
+        },
+        {
+          "day": 15,
+          "spot": 0,
+          "spot_name": "Old Pier",
+          "catch_kg": 1.9,
+          "decision_ms": 2000
+        },
+        {
+          "day": 16,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 6.6,
+          "decision_ms": 2300
+        },
+        {
+          "day": 17,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 8.2,
+          "decision_ms": 2100
+        },
+        {
+          "day": 18,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 7.2,
+          "decision_ms": 1100
+        },
+        {
+          "day": 19,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 3.7,
+          "decision_ms": 2700
+        },
+        {
+          "day": 20,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 3.7,
+          "decision_ms": 1300
+        },
+        {
+          "day": 21,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 8,
+          "decision_ms": 800
+        },
+        {
+          "day": 22,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 7.2,
+          "decision_ms": 1000
+        },
+        {
+          "day": 23,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 7.5,
+          "decision_ms": 900
+        },
+        {
+          "day": 24,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 7.9,
+          "decision_ms": 1300
+        },
+        {
+          "day": 25,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 9.3,
+          "decision_ms": 800
+        },
+        {
+          "day": 26,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 7.3,
+          "decision_ms": 900
+        },
+        {
+          "day": 27,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 6.5,
+          "decision_ms": 1000
+        },
+        {
+          "day": 28,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 4,
+          "decision_ms": 2200
+        },
+        {
+          "day": 29,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 6.3,
+          "decision_ms": 2700
+        },
+        {
+          "day": 30,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 10.2,
+          "decision_ms": 800
+        }
+      ],
+      "true_means": [
+        3.3,
+        5.2,
+        7.7,
+        6.7,
+        7.8
+      ],
+      "true_means_after_shift": null
+    },
+    {
+      "round": 2,
+      "key": "short",
+      "days": 10,
+      "shift_day": null,
+      "total_kg": 52.5,
+      "strategy_note": "i decided to try best spots from season 1 anyway, deep channel let down, but seagrass still had more fish",
+      "note_written_at": "2026-10-16T10:18:34.746Z",
+      "choices": [
+        {
+          "day": 1,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 3.3,
+          "decision_ms": 6100
+        },
+        {
+          "day": 2,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 0,
+          "decision_ms": 2100
+        },
+        {
+          "day": 3,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 8.6,
+          "decision_ms": 4800
+        },
+        {
+          "day": 4,
+          "spot": 1,
+          "spot_name": "Rocky Point",
+          "catch_kg": 6.5,
+          "decision_ms": 5400
+        },
+        {
+          "day": 5,
+          "spot": 0,
+          "spot_name": "Old Pier",
+          "catch_kg": 5.3,
+          "decision_ms": 2400
+        },
+        {
+          "day": 6,
+          "spot": 4,
+          "spot_name": "Lighthouse Reef",
+          "catch_kg": 4.6,
+          "decision_ms": 2300
+        },
+        {
+          "day": 7,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 8.8,
+          "decision_ms": 1800
+        },
+        {
+          "day": 8,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 7.8,
+          "decision_ms": 1800
+        },
+        {
+          "day": 9,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 5.7,
+          "decision_ms": 900
+        },
+        {
+          "day": 10,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 1.9,
+          "decision_ms": 4200
+        }
+      ],
+      "true_means": [
+        2.5,
+        8.7,
+        8.7,
+        4,
+        6.9
+      ],
+      "true_means_after_shift": null
+    },
+    {
+      "round": 3,
+      "key": "changing",
+      "days": 30,
+      "shift_day": 16,
+      "total_kg": 204.7,
+      "strategy_note": "just as season 1, the central regions had more fish but unlike season 1, other regions had fishes as well. this season was all around but mostly switched between central regions such as seagrass and deep channel",
+      "note_written_at": "2026-10-16T10:21:17.576Z",
+      "choices": [
+        {
+          "day": 1,
+          "spot": 4,
+          "spot_name": "Lighthouse Reef",
+          "catch_kg": 8,
+          "decision_ms": 2500
+        },
+        {
+          "day": 2,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 8.7,
+          "decision_ms": 2300
+        },
+        {
+          "day": 3,
+          "spot": 0,
+          "spot_name": "Old Pier",
+          "catch_kg": 6.2,
+          "decision_ms": 1700
+        },
+        {
+          "day": 4,
+          "spot": 1,
+          "spot_name": "Rocky Point",
+          "catch_kg": 10.5,
+          "decision_ms": 1400
+        },
+        {
+          "day": 5,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 6.3,
+          "decision_ms": 1700
+        },
+        {
+          "day": 6,
+          "spot": 4,
+          "spot_name": "Lighthouse Reef",
+          "catch_kg": 9.9,
+          "decision_ms": 1600
+        },
+        {
+          "day": 7,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 6.8,
+          "decision_ms": 1200
+        },
+        {
+          "day": 8,
+          "spot": 0,
+          "spot_name": "Old Pier",
+          "catch_kg": 2.7,
+          "decision_ms": 1500
+        },
+        {
+          "day": 9,
+          "spot": 1,
+          "spot_name": "Rocky Point",
+          "catch_kg": 6,
+          "decision_ms": 1500
+        },
+        {
+          "day": 10,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 9.5,
+          "decision_ms": 1400
+        },
+        {
+          "day": 11,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 7.6,
+          "decision_ms": 2500
+        },
+        {
+          "day": 12,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 8.8,
+          "decision_ms": 1800
+        },
+        {
+          "day": 13,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 8.7,
+          "decision_ms": 1500
+        },
+        {
+          "day": 14,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 14.8,
+          "decision_ms": 1000
+        },
+        {
+          "day": 15,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 13.5,
+          "decision_ms": 1300
+        },
+        {
+          "day": 16,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 3.6,
+          "decision_ms": 1000
+        },
+        {
+          "day": 17,
+          "spot": 1,
+          "spot_name": "Rocky Point",
+          "catch_kg": 5,
+          "decision_ms": 1600
+        },
+        {
+          "day": 18,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 7.1,
+          "decision_ms": 1500
+        },
+        {
+          "day": 19,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 6.4,
+          "decision_ms": 1000
+        },
+        {
+          "day": 20,
+          "spot": 4,
+          "spot_name": "Lighthouse Reef",
+          "catch_kg": 7.3,
+          "decision_ms": 1200
+        },
+        {
+          "day": 21,
+          "spot": 4,
+          "spot_name": "Lighthouse Reef",
+          "catch_kg": 5.5,
+          "decision_ms": 1000
+        },
+        {
+          "day": 22,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 6.9,
+          "decision_ms": 2200
+        },
+        {
+          "day": 23,
+          "spot": 0,
+          "spot_name": "Old Pier",
+          "catch_kg": 3.5,
+          "decision_ms": 2100
+        },
+        {
+          "day": 24,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 1.5,
+          "decision_ms": 1400
+        },
+        {
+          "day": 25,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 2.7,
+          "decision_ms": 1200
+        },
+        {
+          "day": 26,
+          "spot": 4,
+          "spot_name": "Lighthouse Reef",
+          "catch_kg": 6,
+          "decision_ms": 1200
+        },
+        {
+          "day": 27,
+          "spot": 1,
+          "spot_name": "Rocky Point",
+          "catch_kg": 7,
+          "decision_ms": 1200
+        },
+        {
+          "day": 28,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 6.2,
+          "decision_ms": 1400
+        },
+        {
+          "day": 29,
+          "spot": 2,
+          "spot_name": "Seagrass Bed",
+          "catch_kg": 1.3,
+          "decision_ms": 1200
+        },
+        {
+          "day": 30,
+          "spot": 3,
+          "spot_name": "Deep Channel",
+          "catch_kg": 6.7,
+          "decision_ms": 1300
+        }
+      ],
+      "true_means": [
+        3.4,
+        8.1,
+        8.2,
+        8.5,
+        8.6
+      ],
+      "true_means_after_shift": [
+        3.6,
+        4.3,
+        4.7,
+        3.1,
+        7.9
+      ]
+    }
+  ]
+}
